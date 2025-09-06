@@ -15,7 +15,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ivanov/shape-area-lib"
+Homepage = "https://github.com/NikaL25/shape-area-lib"
 
 [project.optional-dependencies]
 dev = ["pytest"]
